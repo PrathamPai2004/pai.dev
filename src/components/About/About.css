@@ -1,0 +1,128 @@
+.about-card__top {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.about-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.about-card__eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  letter-spacing: 0.03em;
+}
+
+.about-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  background-color: var(--accent-soft);
+  color: var(--accent);
+}
+
+.about-card__title {
+  font-size: 1.12rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.about-card__description {
+  font-size: 0.93rem;
+  line-height: 1.62;
+  color: var(--text-secondary);
+}
+
+.about-card__tags {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.about-card__mini-diagram {
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-secondary);
+  border: 1px dashed var(--border-color);
+}
+
+.mini-pipeline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-tertiary);
+}
+
+.mini-pipeline__arrow {
+  color: var(--accent);
+}
+
+/* Balanced 3-Column Desktop Bento Grid Layout */
+.about-card--intro {
+  grid-column: span 2;
+}
+
+.about-card--backend {
+  grid-column: span 1;
+  grid-row: span 2;
+}
+
+.about-card--frontend {
+  grid-column: span 1;
+}
+
+.about-card--database {
+  grid-column: span 1;
+}
+
+.about-card--ai {
+  grid-column: span 2;
+}
+
+.about-card--location {
+  grid-column: span 1;
+  background-image: radial-gradient(var(--grid-dot) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+@media (max-width: 960px) {
+  .about-card--intro,
+  .about-card--location {
+    grid-column: span 2;
+  }
+
+  .about-card--backend,
+  .about-card--frontend,
+  .about-card--database,
+  .about-card--ai {
+    grid-column: span 1;
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-card--intro,
+  .about-card--backend,
+  .about-card--frontend,
+  .about-card--database,
+  .about-card--ai,
+  .about-card--location {
+    grid-column: span 1;
+    grid-row: auto;
+  }
+}
